@@ -1,0 +1,6 @@
+27.06.2026 03:59:29 | Korisnik Antonije se povezao sa adrese ('127.0.0.1', 63854)
+27.06.2026 03:59:33 | Antonije se pretplatio na kategoriju: ispiti
+27.06.2026 03:59:36 | Korisnik Marko se povezao sa adrese ('127.0.0.1', 63857)
+27.06.2026 03:59:46 | Dogadjaj | Kategorija: ispiti | Poslao: Marko | Poruka: Ispit je u petak
+27.06.2026 04:00:25 | Korisnik Antonije se odjavio
+27.06.2026 04:00:28 | Korisnik Marko se odjavio
